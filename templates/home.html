@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>Intentionally Vulnerable Training Application</h2>
+  <p>This lab intentionally includes XSS, SQL injection, and IDOR vulnerabilities.</p>
+  <p>Use only in a controlled local environment for education and authorized testing.</p>
+  <ul>
+    <li><strong>SQLi:</strong> Login and user search features.</li>
+    <li><strong>XSS:</strong> Stored comments board.</li>
+    <li><strong>IDOR:</strong> Order API endpoint with broken object-level authorization.</li>
+  </ul>
+</section>
+{% endblock %}
+

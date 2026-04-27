@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>User Search (Vulnerable)</h2>
+  <form method="get">
+    <label>Query</label>
+    <input type="text" name="q" value="{{ q }}" placeholder="username fragment" />
+    <button type="submit">Search</button>
+  </form>
+  {% if raw_query %}
+    <p class="hint">Executed SQL: <code>{{ raw_query }}</code></p>
+  {% endif %}
+</section>
+<section class="card">
+  <h3>Results</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Username</th>
+        <th>Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in results %}
+      <tr>
+        <td>{{ row.id }}</td>
+        <td>{{ row.username }}</td>
+        <td>{{ row.role }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}
+

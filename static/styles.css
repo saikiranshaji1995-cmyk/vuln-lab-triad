@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+.topbar {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 12px 20px;
+}
+
+.topbar h1 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+.topbar nav a {
+  color: #93c5fd;
+  margin-right: 14px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 980px;
+  margin: 20px auto;
+  padding: 0 16px 24px 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.narrow {
+  max-width: 420px;
+}
+
+label {
+  display: block;
+  margin-top: 8px;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 10px;
+  border: none;
+  background: #1d4ed8;
+  color: white;
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  text-align: left;
+}
+
+.error {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.hint {
+  color: #475569;
+  font-size: 13px;
+}
+
+.comment-list {
+  list-style: none;
+  padding: 0;
+}
+
+.comment-list li {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px 0;
+}
+
+.comment-meta {
+  color: #475569;
+  font-size: 12px;
+}
+
+.comment-body {
+  margin-top: 4px;
+}
+

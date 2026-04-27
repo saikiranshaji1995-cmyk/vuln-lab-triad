@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>Comments Board (Stored XSS Lab)</h2>
+  <form method="post">
+    <label>Comment</label>
+    <textarea name="content" rows="3" required></textarea>
+    <button type="submit">Post Comment</button>
+  </form>
+</section>
+<section class="card">
+  <h3>Recent Comments</h3>
+  <ul class="comment-list">
+    {% for item in entries %}
+      <li>
+        <div class="comment-meta">
+          #{{ item.id }} by {{ item.author }} at {{ item.created_at }}
+        </div>
+        <div class="comment-body">{{ item.content|safe }}</div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}
+
