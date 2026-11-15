@@ -76,6 +76,8 @@ Default lab users:
 docker compose up --build
 ```
 
+The lab binds to loopback by default and uses a per-process random session secret unless `APP_SECRET_KEY` is set. Keep it on a trusted local network; the vulnerabilities below are intentional training exercises.
+
 ## Exploit Demonstrations
 
 Run against local lab instance only:

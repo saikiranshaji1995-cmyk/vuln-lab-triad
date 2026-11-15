@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import os
+import secrets
 import sqlite3
 from pathlib import Path
 from typing import Any, Dict, List
@@ -14,7 +15,7 @@ BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = BASE_DIR / "database" / "vuln_lab.db"
 
 app = Flask(__name__)
-app.config["SECRET_KEY"] = os.environ.get("APP_SECRET_KEY", "lab-secret-key-change-me")
+app.config["SECRET_KEY"] = os.environ.get("APP_SECRET_KEY") or secrets.token_urlsafe(32)
 
 
 def db_connect() -> sqlite3.Connection:
@@ -164,5 +165,5 @@ def handle_500(_error):
 
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", "5000")), debug=True)
+    app.run(host=os.environ.get("HOST", "127.0.0.1"), port=int(os.environ.get("PORT", "5000")), debug=False)
 
